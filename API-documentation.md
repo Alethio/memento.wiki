@@ -2,6 +2,8 @@
 
 Memento makes the scraped data available through an internal API, by default accessible on port 3001 (e.g. http://localhost:3001/api)
 
+> Note: most of the fields follow the [EthOn Ontology](https://ethon.consensys.net/). If you don't know what a field means, search it there first.
+
 The API is comprised of the following endpoints:
 - [`/block/[number]`](#blocknumber)
 - [`/block-range/[start]/[end]`](#block-rangestartend)
