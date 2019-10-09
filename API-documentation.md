@@ -260,6 +260,16 @@ Returns a list containing all the txs of an account.
 ### Input
 - `address` - the address of the account
 
+### Pagination
+Use the following *query* parameters for pagination: 
+- `includedInBlock` + `txIndex` - used as cursor; api will return all txs for this account that are either in the same block but have a smaller `txIndex` or in older blocks.
+- `limit` - the maximum number of txs to return
+
+#### Example call
+```
+curl http://localhost:3001/api/account/[address]/txs?includedInBlock=1340000&txIndex=15&limit=10
+```
+
 ### Example output
 ```
 {
