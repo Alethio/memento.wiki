@@ -267,7 +267,7 @@ Use the following *query* parameters for pagination:
 
 #### Example call
 ```
-curl http://localhost:3001/api/account/[address]/txs?includedInBlock=1340000&txIndex=15&limit=10
+curl http://localhost:3001/api/explorer/account/[address]/txs?includedInBlock=1340000&txIndex=15&limit=10
 ```
 
 ### Example output
